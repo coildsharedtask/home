@@ -557,6 +557,47 @@ section.tight { padding: 56px 0; }
   border-radius: 100px;
 }
 
+/* ===== Accepted papers ===== */
+.paper-items {
+  list-style: none;
+  margin: 0 0 24px;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.paper-item {
+  display: flex;
+  gap: 18px;
+  align-items: flex-start;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 20px 24px;
+}
+
+.paper-id {
+  flex-shrink: 0;
+  min-width: 52px;
+  text-align: center;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--gold-600);
+  background: rgba(233, 169, 59, 0.12);
+  border-radius: 100px;
+  padding: 3px 10px;
+  margin-top: 2px;
+}
+
+.paper-title { font-size: 1.05rem; line-height: 1.4; margin: 0 0 8px; }
+.paper-authors { margin: 0 0 4px; font-size: 0.92rem; color: var(--navy-900); }
+.paper-affils { margin: 0; font-size: 0.82rem; color: var(--ink-soft); }
+.paper-authors sup, .paper-affils sup { font-size: 0.68em; color: var(--gold-600); font-weight: 700; margin-left: 1px; }
+
+.join-note { margin: 14px 0 0; font-size: 0.88rem; color: rgba(255, 255, 255, 0.7); }
+.join-note a { color: var(--gold-300); font-weight: 600; }
+
 /* ===== Paper submission ===== */
 .paper-list {
   margin: 0;
