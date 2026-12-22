@@ -51,7 +51,7 @@
               <span class="badge badge-outline">A COIL-D Project Initiative</span>
             </a>
           </div>
-          <h1>Translate Indian languages <em>directly</em> into Indian languages.</h1>
+          <h1>COILD Indic MT 2026 Shared Task on <em>Direct Translation</em> Across Linguistically Diverse Indic Languages</h1>
           <p class="hero-sub">COILD-INDIC-MT is a shared task on <strong>direct, non-pivoted machine
               translation</strong> between neighbouring Indian languages — no English or Hindi leg anywhere in the
             pipeline. 12 translation directions, three language families, seven writing systems.</p>
@@ -83,7 +83,7 @@
       <div class="wrap">
         <div class="section-head">
           <span class="eyebrow">Motivation</span>
-          <h2>Pivoting through English loses what makes these languages distinct.</h2>
+          <h2>Direct regional translation keeps what makes neighbouring languages distinct.</h2>
           <p>Machine translation between Indian languages is, in practice, almost never <em>between</em> Indian
             languages. Where an Indic–Indic direction is supported at all, it is typically realised by pivoting through
             English or Hindi — lossy in exactly the places neighbouring Indian languages are rich: honorific agreement,
@@ -437,6 +437,10 @@
             <div class="aff">Senior Applied Scientist, Amazon</div>
             <p class="speaker-talk">Generative Recommender Systems and Semantic IDs: Foundations and Applications</p>
             <p class="speaker-slot">Invited talk 2 · 15:30–15:50 IST</p>
+            <details class="speaker-bio">
+              <summary>About the speaker</summary>
+              <p>Abhinav Bohra is a Senior Applied Scientist at Amazon Advertising with over a decade of experience in artificial intelligence, machine learning, and large-scale recommendation systems. At Amazon, he leads the development of AI solutions that improve product discovery, advertising relevance, and recommendations across global marketplaces. Beyond his industry work, Abhinav contributes to the AI research community as a Challenge Co-Chair of ACM RecSys and mentors technology startups through Johns Hopkins Technology Ventures and Techstars.</p>
+            </details>
           </div>
           <div class="org-card speaker-card">
             <div class="org-photo-wrap" data-initials="MS">
@@ -464,8 +468,14 @@
             </div>
             <h4>Sutanshu Raj</h4>
             <div class="aff">Lead Researcher, Gnani.ai</div>
-            <p class="speaker-talk">Building Indic-specific RL environments, GRPO and MOPD</p>
+            <p class="speaker-talk">Post-Training an Indic Reasoning Model, by Domain: Indic RL Environments, GRPO Teachers, and Multi-Teacher On-Policy Distillation</p>
             <p class="speaker-slot">Invited talk 4 · 17:20–17:40 IST</p>
+            <details class="speaker-bio">
+              <summary>About the talk</summary>
+              <p>Large reasoning models can score well on English maths benchmarks and still fail Indian users: they answer Hindi or Tamil prompts in English, follow instructions poorly, and are unreliable on code, tools and safety. This talk follows the post-training of Evon V3.4, an open-weight 30B hybrid Mamba–Transformer mixture-of-experts model built by Gnani.ai for English and Indian languages.</p>
+              <p>We first show why common reinforcement-learning environments push a model toward English, and how a verifiable Indic instruction-following environment reversed that pressure without hurting maths. We then describe training one expert per domain with GRPO, each against its own verifier: a Lean 4 compiler, maths answer checking, unit tests, and a safety judge. Next, we combine the experts into a single student with routed multi-teacher on-policy distillation, where each prompt is graded token by token by the teacher for its domain. Routing turned out to matter: a single maths teacher passed its habit of answering English questions in an Indic script on to the student, while routing English and Indic prompts to different teachers kept that drift below 1%.</p>
+              <p>We close with what the final model gained and lost, including clear improvements in instruction following and Indic language control alongside regressions in exam knowledge and translation. The talk ends with practical lessons for anyone building reward functions and distillation pipelines for multilingual models.</p>
+            </details>
             <details class="speaker-bio">
               <summary>About the speaker</summary>
               <p>Sutanshu Raj is Lead Researcher at Gnani.ai, where he leads a ten-person team doing post-training research for Gnani-Evon, a 30B hybrid Mamba-Transformer mixture-of-experts reasoning model for English and eight Indian languages. His work covers reinforcement learning, reward design, fine-tuning, continual pretraining and tokenizer adaptation. He is first author of the model's technical report. Before Gnani.ai, he led the release of GoudERP, an open-weight LLM for enterprise resource planning, and co-founded Instoried, a multilingual content-generation startup. Across more than 12 years in machine learning, his work has ranged from imaging algorithms for Microsoft Lumia to point-of-care diagnostic devices in rural Indian clinics. He holds an M.Sc. in Signal Processing from Tampere University of Technology, Finland.</p>
@@ -597,7 +607,7 @@
             <div class="prog-body">
               <span class="prog-kind">Invited talk 4</span>
               <p class="prog-title">Sutanshu Raj — Lead Researcher, Gnani.ai</p>
-              <p class="prog-talk-title">Building Indic-specific RL environments, GRPO and MOPD</p>
+              <p class="prog-talk-title">Post-Training an Indic Reasoning Model, by Domain: Indic RL Environments, GRPO Teachers, and Multi-Teacher On-Policy Distillation</p>
             </div>
           </li>
         </ol>
