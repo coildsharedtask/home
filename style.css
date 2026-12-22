@@ -201,8 +201,8 @@ section.tight { padding: 56px 0; }
 }
 
 .hero h1 {
-  font-size: clamp(2.1rem, 4vw, 3rem);
-  line-height: 1.12;
+  font-size: clamp(1.8rem, 3.2vw, 2.5rem);
+  line-height: 1.15;
   margin-bottom: 0.45em;
 }
 
