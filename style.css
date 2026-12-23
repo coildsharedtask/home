@@ -566,6 +566,8 @@ section.tight { padding: 56px 0; }
 }
 
 .speaker-card .org-photo-wrap { width: 120px; height: 120px; }
+.keynote-grid { grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); } /* same columns as the invited-speaker grid */
+.speaker-subhead { margin-top: 64px; }
 .speaker-card .aff { margin-bottom: 10px; }
 .speaker-card h4 a { text-decoration: none; color: var(--navy-900); }
 .speaker-card h4 a:hover { color: var(--gold-600); text-decoration: underline; }
