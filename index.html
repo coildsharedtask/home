@@ -401,8 +401,52 @@
     <!-- INVITED SPEAKERS -->
     <section id="invited-speakers">
       <div class="wrap">
-        <div class="section-head">
+        <div class="section-head" id="keynotes">
           <span class="eyebrow">Workshop · 23 Dec 2026</span>
+          <h2>Keynote talks</h2>
+          <p>Two keynote talks from the Digital India BHASHINI Division open the COILD-INDIC-MT workshop session.</p>
+        </div>
+
+        <div class="speaker-grid keynote-grid">
+          <div class="org-card speaker-card">
+            <div class="org-photo-wrap" data-initials="SPS">
+              <img class="org-photo" src="images/shailendra.png" alt="Mr. Shailendra Pal Singh"
+                onerror="this.style.display='none';this.parentElement.classList.add('img-fallback')">
+            </div>
+            <h4>Mr. Shailendra Pal Singh</h4>
+            <div class="aff">Senior General Manager, Digital India BHASHINI Division</div>
+            <p class="speaker-talk">National Hub for Language Technology (NHLT) and the Technology and Infrastructure Powering BHASHINI's Multilingual AI Ecosystem</p>
+            <details class="speaker-bio">
+              <summary>About the talk</summary>
+              <p>The session will explore the technical architecture of the NHLT platform, its inferencing infrastructure, developer platform and the underlying technology stack, including Redis and other infrastructure components. Moving beyond the application-level demonstrations, the session will provide insights into how AI models are deployed, accessed and executed through the platform, how developers can leverage the available infrastructure, and how various technical components work together to power real-world multilingual AI use cases at scale.</p>
+            </details>
+            <details class="speaker-bio">
+              <summary>About the speaker</summary>
+              <p>Mr. Shailendra Pal Singh, Senior General Manager, Digital India BHASHINI Division, will deliver a dedicated technical session focusing on the National Hub for Language Technology (NHLT) and the technology and infrastructure powering BHASHINI's multilingual AI ecosystem.</p>
+            </details>
+          </div>
+          <div class="org-card speaker-card">
+            <div class="org-photo-wrap" data-initials="DA">
+              <img class="org-photo" src="images/deboshree.png" alt="Ms. Deboshree Adhikary"
+                onerror="this.style.display='none';this.parentElement.classList.add('img-fallback')">
+            </div>
+            <h4>Ms. Deboshree Adhikary</h4>
+            <div class="aff">Assistant Manager, Awareness &amp; Coordination, Digital India BHASHINI Division</div>
+            <p class="speaker-talk">Showcasing Multilingual AI Use Cases, Technology and the Developer Ecosystem</p>
+            <details class="speaker-bio">
+              <summary>About the talk</summary>
+              <p>This talk introduces the BHASHINI ecosystem, its expanding range of multilingual AI applications and the opportunities available for developers, institutions and technology partners to engage with the platform. It highlights BHASHINI use cases across sectors, demonstrating how language AI is enabling inclusive access to digital services, and includes live demonstrations of BHASHINI's Speech-to-Speech Translation, Speech-to-Text and Text-to-Speech capabilities, providing practical insights into the application of multilingual AI technologies.</p>
+              <p>The talk also gives an overview of the BHASHINI Onboarding Platform, covering its capabilities, onboarding process, available resources and achievements in bringing developers and institutions into the ecosystem. It further highlights BHASHINI's growing institutional and technology partnerships and its vision for BHASHINI Samuday, a collaborative community of developers, researchers, institutions and language technology enthusiasts working towards strengthening India's multilingual AI ecosystem.</p>
+            </details>
+            <details class="speaker-bio">
+              <summary>About the speaker</summary>
+              <p>Deboshree Adhikary is the Awareness &amp; Coordination Assistant Manager at the Digital India BHASHINI Division (MeitY), where she leads public outreach and ecosystem engagement to advance multilingual AI and inclusive digital public infrastructure across India.</p>
+              <p>She has represented BHASHINI at national and global forums—including the UNDP Atlas of Innovation launch and the Doctors AI Global Summit—showcasing how tools like Shrutlekh and Edge AI bridge language gaps in governance and healthcare. Previously, she worked across public health communication at Jhpiego, knowledge management at SDS India, and broadcast journalism as a news anchor. A Gold Medalist in Labour Studies &amp; Social Protection from the Tata Institute of Social Sciences (TISS), her work focuses on technology, social inclusion, and accessible public communication.</p>
+            </details>
+          </div>
+        </div>
+
+        <div class="section-head speaker-subhead">
           <h2>Invited speakers</h2>
           <p>Four invited talks are part of the COILD-INDIC-MT workshop session at ICON 2026. Talk timings are listed
             in the <a href="#programme">programme</a> below.</p>
@@ -417,7 +461,6 @@
             <h4><a href="https://www.iitg.ac.in/samit/" target="_blank" rel="noopener">Prof. Samit Bhattacharya</a></h4>
             <div class="aff">Professor, CSE, IIT Guwahati</div>
             <p class="speaker-talk">Data Collection Challenges in Data-Driven NLP: Case for Indian Languages</p>
-            <p class="speaker-slot">Invited talk 1 · 14:40–15:00 IST</p>
             <details class="speaker-bio">
               <summary>About the talk</summary>
               <p>The advent of Large Language Models (LLMs) has made NLP quite popular in recent days. It has also brought into focus the role of data in building modern NLP systems. However, the focus on the successful deployment of LLMs in various domains led to the overlooking of a crucial aspect of that very success: data (for training &amp; refinement). Collection of quality data in sufficient quantity is not easy! The problem compounds further when we think of the huge language diversities in India, where data-driven NLP can have huge potential. In this talk, I shall touch upon the challenges in data collection, with specific focus on low-resource Indian languages. I will cover some of the prominent works undertaken in the past to address this issue along with our effort in the COIL-D project, a consortium on data collection activities for Indian Language NLP systems, which is a part of the Mission Bhashini project of the Govt of India.</p>
@@ -436,7 +479,11 @@
             <h4><a href="https://www.linkedin.com/in/abhinavbohra/" target="_blank" rel="noopener">Abhinav Bohra</a></h4>
             <div class="aff">Senior Applied Scientist, Amazon</div>
             <p class="speaker-talk">Generative Recommender Systems and Semantic IDs: Foundations and Applications</p>
-            <p class="speaker-slot">Invited talk 2 · 15:30–15:50 IST</p>
+            <details class="speaker-bio">
+              <summary>About the talk</summary>
+              <p>Before buying a camera, a shopper may want to compare it with other models in the same price range. After the purchase, a compatible lens may be a better recommendation. What does a model need to know about the products, and what can it infer from the shopper’s behaviour? In this talk, I’ll introduce generative recommender systems and explain the role of Semantic IDs. A Semantic ID represents a product as a short sequence of tokens that can reflect its features or how people interact with it. Related products can share tokens, so what the model learns about one can help it recommend another.</p>
+              <p>In generative retrieval, a model can use a shopper’s recent activity to predict a product ID one token at a time. The system then retrieves the corresponding product from the catalogue. Drawing on examples from industry, I’ll compare the techniques different companies use to build and apply Semantic IDs. We’ll look at the practical problems they aim to solve, what they choose to encode in each ID and how those choices affect the recommendations people see.</p>
+            </details>
             <details class="speaker-bio">
               <summary>About the speaker</summary>
               <p>Abhinav Bohra is a Senior Applied Scientist at Amazon Advertising with over a decade of experience in artificial intelligence, machine learning, and large-scale recommendation systems. At Amazon, he leads the development of AI solutions that improve product discovery, advertising relevance, and recommendations across global marketplaces. Beyond his industry work, Abhinav contributes to the AI research community as a Challenge Co-Chair of ACM RecSys and mentors technology startups through Johns Hopkins Technology Ventures and Techstars.</p>
@@ -450,7 +497,6 @@
             <h4><a href="https://muralikrishnasn.github.io/" target="_blank" rel="noopener">Dr. Muralikrishna S N</a></h4>
             <div class="aff">MIT, MAHE, Manipal</div>
             <p class="speaker-talk">In-Context Learning for Low-Resource Indian Languages</p>
-            <p class="speaker-slot">Invited talk 3 · 16:20–16:40 IST</p>
             <details class="speaker-bio">
               <summary>About the talk</summary>
               <p>The rapid advancement of Large Language Models (LLMs) has opened new avenues for addressing the challenges associated with low-resource languages. In-Context Learning (ICL) enables these models to adapt to new tasks through contextual demonstrations without explicitly updating model parameters, offering a promising alternative to conventional fine-tuning approaches. This talk explores the fundamental principles of ICL and its potential for low-resource language processing, with particular emphasis on Indian languages.</p>
@@ -469,7 +515,6 @@
             <h4>Sutanshu Raj</h4>
             <div class="aff">Lead Researcher, Gnani.ai</div>
             <p class="speaker-talk">Post-Training an Indic Reasoning Model, by Domain: Indic RL Environments, GRPO Teachers, and Multi-Teacher On-Policy Distillation</p>
-            <p class="speaker-slot">Invited talk 4 · 17:20–17:40 IST</p>
             <details class="speaker-bio">
               <summary>About the talk</summary>
               <p>Large reasoning models can score well on English maths benchmarks and still fail Indian users: they answer Hindi or Tamil prompts in English, follow instructions poorly, and are unreliable on code, tools and safety. This talk follows the post-training of Evon V3.4, an open-weight 30B hybrid Mamba–Transformer mixture-of-experts model built by Gnani.ai for English and Indian languages.</p>
@@ -501,6 +546,14 @@
         </div>
 
         <ol class="prog-list">
+          <li class="prog-row prog-talk">
+            <span class="prog-time">14:00–14:30</span>
+            <div class="prog-body">
+              <span class="prog-kind">Keynote</span>
+              <p class="prog-title">Mr. Shailendra Pal Singh — Senior General Manager, Digital India BHASHINI Division</p>
+              <p class="prog-talk-title">National Hub for Language Technology (NHLT) and the Technology and Infrastructure Powering BHASHINI's Multilingual AI Ecosystem</p>
+            </div>
+          </li>
           <li class="prog-row">
             <span class="prog-time">14:30–14:40</span>
             <div class="prog-body">
